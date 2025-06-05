@@ -27,3 +27,5 @@ The above command provides and updater for your shortcuts. If called with no opt
 The above command is pretty self explanatory. If called with no options, the code and shortcut will stop running. If called with text, that text will be output, and the code will stop running.
 
 More commands coming soon!
+
+# hm…
